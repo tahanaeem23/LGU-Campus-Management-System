@@ -1,0 +1,5 @@
+Rows before cleaning: 6
+Rows after cleaning: 6
+Duplicate/invalid rows removed: 0
+Missing values before cleaning: 0
+Text fields: trimmed; missing text replaced with empty strings.

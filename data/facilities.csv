@@ -1,0 +1,7 @@
+﻿facility_id,name,category,description,location_status
+1,Main Gate,Entrance,Main campus entry point,user-confirmation-needed
+2,Main University Building,Academic / Administration,Main university building; Computer Science Department is inside this building,user-confirmation-needed
+3,LGU Library,Library,Campus library,user-confirmation-needed
+4,LGU Cafe,Cafeteria,Campus cafe / student dining,user-confirmation-needed
+5,LGU Sports Complex,Sports,Campus sports facility,user-confirmation-needed
+6,LGU Parking,Parking,Campus parking area,user-confirmation-needed

@@ -1,0 +1,11 @@
+PROJECT: Intelligent Campus Management and Navigation System
+UNIVERSITY: Lahore Garrison University
+COURSE: AI Python
+
+GROUP MEMBERS:
+
+1. Muhammad Taha Naeem - Roll No: 164
+2. Muhammad Maaz Murtaza - Roll No: 156
+3. Safi ur Rehman - Roll No: 159
+4. Muhammad Huzaifa - Roll No: 142
+5. Shehryar Faisal - Roll No: 131

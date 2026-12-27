@@ -1,0 +1,93 @@
+{
+  "dataset_note": "Schematic demonstration graph only. Coordinates are illustrative 0-100 plotting positions; edge distances/times are unverified example values and must be measured/confirmed before representing as real LGU routes.",
+  "nodes": {
+    "Main Gate": {
+      "name": "Main Gate",
+      "coords": [
+        10,
+        50
+      ],
+      "description": "Main campus entrance (confirm exact position)."
+    },
+    "Main University Building": {
+      "name": "Main University Building",
+      "coords": [
+        45,
+        55
+      ],
+      "description": "Main university building; Computer Science Department is inside this building."
+    },
+    "LGU Library": {
+      "name": "LGU Library",
+      "coords": [
+        65,
+        75
+      ],
+      "description": "Campus library (confirm exact position)."
+    },
+    "LGU Cafe": {
+      "name": "LGU Cafe",
+      "coords": [
+        65,
+        45
+      ],
+      "description": "Campus cafe (confirm exact position)."
+    },
+    "LGU Sports Complex": {
+      "name": "LGU Sports Complex",
+      "coords": [
+        85,
+        25
+      ],
+      "description": "Campus sports complex (confirm exact position)."
+    },
+    "LGU Parking": {
+      "name": "LGU Parking",
+      "coords": [
+        25,
+        25
+      ],
+      "description": "Campus parking area (confirm exact position)."
+    }
+  },
+  "edges": {
+    "Main Gate": {
+      "Main University Building": {
+        "distance": 250,
+        "time": 3.1
+      },
+      "LGU Parking": {
+        "distance": 120,
+        "time": 1.5
+      }
+    },
+    "Main University Building": {
+      "LGU Library": {
+        "distance": 180,
+        "time": 2.3
+      },
+      "LGU Cafe": {
+        "distance": 150,
+        "time": 1.9
+      }
+    },
+    "LGU Library": {
+      "LGU Sports Complex": {
+        "distance": 300,
+        "time": 3.8
+      }
+    },
+    "LGU Cafe": {
+      "LGU Sports Complex": {
+        "distance": 350,
+        "time": 4.4
+      },
+      "LGU Parking": {
+        "distance": 280,
+        "time": 3.5
+      }
+    },
+    "LGU Sports Complex": {},
+    "LGU Parking": {}
+  }
+}
